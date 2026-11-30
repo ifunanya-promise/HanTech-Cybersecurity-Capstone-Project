@@ -133,9 +133,3 @@ This capstone provided an opportunity to connect cybersecurity theory with pract
 One of my biggest takeaways is that finding a vulnerability is only part of the job. Understanding its consequences and recommending controls that reduce the risk are equally important.
 
 This is one step in my continuing cybersecurity learning journey.
-
-## Full Project Report
-
-For a detailed breakdown of the vulnerability assessment, risk analysis, security findings, GRC recommendations and cloud security considerations, please see the full project report below.
-
-📄 **[View the HanTech Cybersecurity Capstone Report (PDF)](From Vulnerability to Compliance_ Securing Legacy and Cloud Systems at HanTech (2).pdf)**
