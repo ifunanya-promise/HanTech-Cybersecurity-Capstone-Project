@@ -138,4 +138,4 @@ This is one step in my continuing cybersecurity learning journey.
 
 For a detailed breakdown of the vulnerability assessment, risk analysis, security findings, GRC recommendations and cloud security considerations, please see the full project report below.
 
-📄 **[View the HanTech Cybersecurity Capstone Report (PDF)]()**
+📄 **[View the HanTech Cybersecurity Capstone Report (PDF)](From Vulnerability to Compliance_ Securing Legacy and Cloud Systems at HanTech (2).pdf)**
